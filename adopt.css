@@ -1,0 +1,108 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f3f3f3;
+        }
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 13px;
+            text-align: center;
+        }
+        nav {
+            background-color: #666;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+h1 {
+    color: white; /* Set text color to white */
+    background-color: #333; /* Set background color to dark gray */
+    padding: 10px 20px; /* Add padding for better spacing */
+}
+h2 {
+    color: black;
+    line-height: 1.2; /* Adjust line spacing for headings */
+}
+
+p {
+    color: #666;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+.form-link {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.form-link:hover {
+    background-color: #0056b3;
+}
+.adoption-form {
+    float: right;
+    margin-top: 20px;
+    border: 2px solid #333; /* Border style */
+    padding: 10px; /* Padding for better spacing */
+    border-radius: 5px; /* Rounded corners */
+}
+.adoption-form,
+.view-pets {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.FindPet {
+    margin-top: 5px; /* Adds spacing above the heading */
+    line-height: 1; /* Adjust the value to increase or decrease line spacing */
+}
+
+.bullets{
+    margin-left: 50px;
+}
+.bullets li {
+    line-height: 1.5; /* Adjust line spacing as needed */
+}

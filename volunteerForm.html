@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Form</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center align the heading */
+h1 {
+    text-align: center;
+}
+
+/* Form container styles */
+form {
+    max-width: 600px; /* Limit form width for better readability */
+    margin: 0 auto; /* Center the form horizontally */
+    padding: 20px; /* Add padding for spacing */
+    background-color: #f9f9f9; /* Light gray background */
+    border-radius: 8px; /* Rounded corners */
+}
+
+/* Margin for form groups */
+.form-group {
+    margin-bottom: 20px; /* Add space between form groups */
+}
+
+/* Bold labels for better readability */
+label {
+    font-weight: bold;
+}
+
+/* Input field styles */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%; /* Take up full width */
+    padding: 10px; /* Add padding for input fields */
+    margin-top: 5px; /* Add space above input fields */
+    border: 1px solid #ccc; /* Add border with light gray color */
+    border-radius: 4px; /* Rounded corners */
+}
+
+/* Submit button styles */
+input[type="submit"] {
+    width: 100%; /* Take up full width */
+    padding: 10px; /* Add padding for button */
+    background-color: #007bff; /* Blue background color */
+    color: #fff; /* White text color */
+    border: none; /* Remove border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Show pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+/* Hover effect for submit button */
+input[type="submit"]:hover {
+    background-color: #0056b3; /* Darker blue color on hover */
+}
+
+</style>
+</head>
+<body>
+<h1>Become a Volunteer</h1>
+<form action="your-server-url" method="post">
+    <div class="form-group">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+    <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+    </div>
+    <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" required>
+    </div>
+    <div class="form-group">
+        <label for="address">Address:</label>
+        <input type="text" id="address" name="address" required>
+    </div>
+    <div class="form-group">
+        <label for="availability">Availability:</label>
+        <input type="text" id="availability" name="availability" required>
+    </div>
+    <div class="form-group">
+        <label for="skills">Skills and Experience (if any):</label>
+        <textarea id="skills" name="skills" rows="4"></textarea>
+    </div>
+    <div class="form-group">
+        <label for="message">Why do you want to volunteer with us?</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+    </div>
+    <div class="form-group">
+        <input type="submit" value="Submit">
+    </div>
+</form>
+
+
+</body>
+</html>

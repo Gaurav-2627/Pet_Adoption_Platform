@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donation Form</title>
+    <style>
+/* Resetting default margin and padding */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center align the heading */
+h1 {
+    text-align: center;
+}
+
+/* Form container styles */
+form {
+    max-width: 600px; /* Limit form width for better readability */
+    margin: 0 auto; /* Center the form horizontally */
+    padding: 20px; /* Add padding for spacing */
+    background-color: #f9f9f9; /* Light gray background */
+    border-radius: 8px; /* Rounded corners */
+}
+
+/* Margin for form groups */
+.form-group {
+    margin-bottom: 20px; /* Add space between form groups */
+}
+
+/* Bold labels for better readability */
+label {
+    font-weight: bold;
+}
+
+/* Input field styles */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%; /* Take up full width */
+    padding: 10px; /* Add padding for input fields */
+    margin-top: 5px; /* Add space above input fields */
+    border: 1px solid #ccc; /* Add border with light gray color */
+    border-radius: 4px; /* Rounded corners */
+}
+
+/* Submit button styles */
+input[type="submit"] {
+    width: 100%; /* Take up full width */
+    padding: 10px; /* Add padding for button */
+    background-color: #007bff; /* Blue background color */
+    color: #fff; /* White text color */
+    border: none; /* Remove border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Show pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+/* Hover effect for submit button */
+input[type="submit"]:hover {
+    background-color: #0056b3; /* Darker blue color on hover */
+}
+
+    </style>
+</head>
+<body>
+
+<h1>Donation Form</h1>
+
+<form action="process_donation.php" method="post">
+    <h3>Personal Information</h3>
+    <label for="full_name">Full Name:</label><br>
+    <input type="text" id="full_name" name="full_name" required><br><br>
+
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone"><br><br>
+
+    <label for="mailing_address">Mailing Address:</label><br>
+    <textarea id="mailing_address" name="mailing_address" rows="4"></textarea><br><br>
+
+    <h3>Donation Details</h3>
+    <label for="donation_amount">Donation Amount:</label><br>
+    <input type="number" id="donation_amount" name="donation_amount" min="0" step="any" required><br><br>
+
+    <label for="donation_frequency">Donation Frequency:</label><br>
+    <select id="donation_frequency" name="donation_frequency" required>
+        <option value="one_time">One-time</option>
+        <option value="monthly">Monthly</option>
+        <option value="yearly">Yearly</option>
+    </select><br><br>
+
+    <label for="donation_purpose">Donation Purpose:</label><br>
+    <input type="text" id="donation_purpose" name="donation_purpose"><br><br>
+
+    <h3>Payment Information</h3>
+    <label for="card_number">Credit Card Number:</label><br>
+    <input type="text" id="card_number" name="card_number" required><br><br>
+
+    <label for="expiration_date">Expiration Date:</label><br>
+    <input type="text" id="expiration_date" name="expiration_date" placeholder="MM/YY" required><br><br>
+
+    <label for="cvv_code">CVV Code:</label><br>
+    <input type="text" id="cvv_code" name="cvv_code" required><br><br>
+
+    <label for="billing_address">Billing Address:</label><br>
+    <textarea id="billing_address" name="billing_address" rows="4"></textarea><br><br>
+
+    <h3>Acknowledgment and Communication Preferences</h3>
+    <label for="acknowledgment_name">Acknowledgment Name:</label><br>
+    <input type="text" id="acknowledgment_name" name="acknowledgment_name"><br><br>
+
+    <label for="communication_preferences">Communication Preferences:</label><br>
+    <input type="checkbox" id="communication_preferences" name="communication_preferences" value="opt_in"> Opt-in to receive updates<br><br>
+
+    <h3>Additional Information</h3>
+    <label for="comments">Comments or Message:</label><br>
+    <textarea id="comments" name="comments" rows="4"></textarea><br><br>
+
+    <label for="employer_matching">Employer Matching:</label><br>
+    <input type="checkbox" id="employer_matching" name="employer_matching" value="yes"> My employer offers matching donations<br><br>
+
+    <label for="how_hear">How Did You Hear About Us:</label><br>
+    <input type="text" id="how_hear" name="how_hear"><br><br>
+
+    <h3>Privacy Policy and Terms of Service</h3>
+    <p>By submitting this form, you agree to our <a href="privacy_policy.html" target="_blank">Privacy Policy</a> and <a href="terms_of_service.html" target="_blank">Terms of Service</a>.</p>
+
+    <input type="submit" value="Submit Donation">
+</form>
+
+</body>
+</html>
